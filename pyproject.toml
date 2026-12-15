@@ -7,7 +7,7 @@ name = "lexideck"
 version = "0.1.0"
 description = "Turn vocabulary lists (CSV) into Anki decks and practise them with spaced repetition in the terminal."
 readme = "README.md"
-requires-python = ">=3.9"
+requires-python = ">=3.10"
 license = { text = "MIT" }
 keywords = ["language-learning", "anki", "flashcards", "spaced-repetition", "vocabulary"]
 classifiers = [
