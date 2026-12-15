@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "lexideck"
+version = "0.1.0"
+description = "Turn vocabulary lists (CSV) into Anki decks and practise them with spaced repetition in the terminal."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+keywords = ["language-learning", "anki", "flashcards", "spaced-repetition", "vocabulary"]
+classifiers = [
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Topic :: Education",
+]
+dependencies = []
+
+[project.optional-dependencies]
+anki = ["genanki>=0.13"]
+dev = ["pytest>=7", "genanki>=0.13"]
+
+[project.scripts]
+lexideck = "lexideck.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
